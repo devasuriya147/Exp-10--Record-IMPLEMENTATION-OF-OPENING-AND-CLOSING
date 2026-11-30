@@ -70,7 +70,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Create a blank image
-image = np.zeros((500, 500, 3), dtype=np.uint8)
+image =cv2.imread("sunimg.png")
 
 # Add text on the image using cv2.putText
 font = cv2.FONT_HERSHEY_SIMPLEX
@@ -102,16 +102,16 @@ plt.axis('off')
 ```
 
 ### Original Image
-<img width="437" height="466" alt="image" src="https://github.com/user-attachments/assets/b0e05262-f65e-4321-87eb-40337284b06f" />
+<img width="417" height="527" alt="image" src="https://github.com/user-attachments/assets/583a2192-2de8-4a8e-a5c6-b2ad1a8df349" />
 
 
 
 ### Opening Operation
-<img width="437" height="462" alt="image" src="https://github.com/user-attachments/assets/bb1f4737-9520-40ed-9caa-b1c842dd09eb" />
+<img width="415" height="517" alt="image" src="https://github.com/user-attachments/assets/5408a9c3-52d5-4b4b-827d-009af5cc81eb" />
 
 
 ### Closing Operation
-<img width="433" height="460" alt="image" src="https://github.com/user-attachments/assets/b219062d-2e3a-43d2-9138-860dade735b4" />
+<img width="421" height="527" alt="image" src="https://github.com/user-attachments/assets/c919f232-3da3-4a33-ae85-f04a18c17187" />
 
 
 ## Applications
