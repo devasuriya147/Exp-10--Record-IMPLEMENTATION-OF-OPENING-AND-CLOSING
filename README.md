@@ -58,9 +58,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name:** SAIPRASATH P
+**Name:** DEVASURYA M
 
-**Register No:** 212224230238
+**Register No:** 212225230048
 
 ## Output
 ## PROGRAM
